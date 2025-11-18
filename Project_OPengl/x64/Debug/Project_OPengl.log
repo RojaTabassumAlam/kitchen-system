@@ -1,0 +1,14 @@
+﻿  Source.cpp
+D:\Project_OPengl\Source.cpp(168,105): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(168,73): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(169,105): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(169,73): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(170,83): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(170,56): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(171,83): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(171,56): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(173,101): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(173,70): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(197,110): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Project_OPengl\Source.cpp(197,80): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  Project_OPengl.vcxproj -> D:\Project_OPengl\x64\Debug\Project_OPengl.exe
